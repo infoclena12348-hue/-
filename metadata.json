@@ -1,0 +1,7 @@
+{
+  "name": "背景削除ツール",
+  "description": "Gemini AIを活用した、簡単で高品質な背景削除ツールです。画像をアップロードするだけで、被写体をきれいに切り抜きます。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
